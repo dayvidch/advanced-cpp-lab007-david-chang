@@ -13,10 +13,12 @@ int fibonacci(int n);
 int fibonacciIterative(int n);
 
 int binarySearch(const std::vector<int>& array, int target);
+int binarySearchHelper(const std::vector<int>& array, int target, int left, int right);
 int binarySearchIterative(const std::vector<int>& array, int target);
 
 int arraySum(const std::vector<int>& array);
 int arraySumIterative(const std::vector<int>& array);
 
 void reverseArray(std::vector<int>& array);
+void reverseArrayHelper(std::vector<int>& array, int left, int right);
 void reverseArrayIterative(std::vector<int>& array);
